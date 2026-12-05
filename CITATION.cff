@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite the published article when using this work or its supporting materials."
+type: dataset
+title: "Selected supporting materials for thermal-hydraulic design of an adsorption fixed bed"
+authors:
+  - family-names: Zhao
+    given-names: Peng
+  - family-names: Zhou
+    given-names: Zeyu
+  - family-names: Yu
+    given-names: Hao
+  - family-names: Ji
+    given-names: Dongxu
+  - family-names: Miyazaki
+    given-names: Takahiko
+  - family-names: Thu
+    given-names: Kyaw
+url: "https://github.com/yUbHe3E/adsorption-bed-thermal-hydraulic-design"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhao
+      given-names: Peng
+    - family-names: Zhou
+      given-names: Zeyu
+    - family-names: Yu
+      given-names: Hao
+    - family-names: Ji
+      given-names: Dongxu
+    - family-names: Miyazaki
+      given-names: Takahiko
+    - family-names: Thu
+      given-names: Kyaw
+  title: "Physics-guided machine learning for thermal–hydraulic design of a non-isothermal adsorption fixed bed"
+  journal: "Energy Conversion and Management"
+  year: 2026
+  doi: "10.1016/j.enconman.2026.122454"
+  url: "https://doi.org/10.1016/j.enconman.2026.122454"

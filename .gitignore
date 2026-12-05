@@ -1,0 +1,23 @@
+# Publish only the selected supporting materials and documentation.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.md
+!/CITATION.cff
+!/DATA_ACCESS.md
+!/digitized_outlet_32.csv
+!/database_60.csv
+!/accepted_44_responses.csv
+!/independent_12_predictions.csv
+!/selected_20_predictions_and_direct.csv
+!/parameter_stress_20.csv
+!/nominal_front_90.csv
+!/paired_joint_32.csv
+!/design_matrix.csv
+!/derived_transport_coordinates.csv
+!/docs/
+!/docs/data_dictionary.md
+!/methods/
+!/methods/cv_model_selection.csv
+!/methods/inspect_public_data.py
